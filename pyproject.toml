@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dataaegis"
+version = "0.1.0"
+description = "DataAegis: local demo of data reliability + observability with Great Expectations"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "click>=8.1.7",
+  "great-expectations>=0.18.19",
+  "psycopg2-binary>=2.9.9",
+  "pandas>=2.1.0",
+  "requests>=2.31.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dataaegis*"]
